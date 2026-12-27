@@ -45,7 +45,7 @@
   education1: MSc in Bioinformatics, University of British Columbia, Canada
   education2: MSc in Computer Engineering (Software), Shahid Rajaee Teacher Training University, Iran
   education3: BSc in Computer Engineering (Software), Isfahan University, Iran
-  alumni: 0
+  alumni: 1
 
 - name: Chengyou Liu
   photo: chengyou.jpg
@@ -116,7 +116,7 @@
   number_educ: 2
   education1: PhD in Materials Engineering, University of British Columbia, Canada
   education2: MSc in Mechanical Engineering, Iran University of Science and Technology
-  alumni: 0
+  alumni: 1
 
 - name: George Wright
   photo: George.jpg
@@ -147,7 +147,7 @@
   number_educ: 2
   education1: PhD student in Bioinformatics, University of British Columbia, Canada
   education2: BSc in Electrical Engineering (minor in Biomedical Engineering), University of Toronto, Canada
-  alumni: 0
+  alumni: 1
 
 # Sept 2021
 - name: Puria Azadi
@@ -245,7 +245,7 @@
   number_educ: 2
   education1: MSc student in Bioinformatics, University of British Columbia, Canada
   education2: BSc in Computer Engineering,  Amirkabir University of Technology, Iran
-  alumni: 0
+  alumni: 1
 
 # July 2023
 - name: Michael Diaz-Stewart
@@ -260,13 +260,13 @@
   number_educ: 2
   education1: MSc student in Biomedical Engineering, University of British Columbia, Canada
   education2: Hons. BSc in Biology (Biomedical Science), York Univeristy, Canada
-  alumni: 0
+  alumni: 1
 
 
 # Jan 2024
 - name: Haoran Liu
   photo: haoran.jpg
-  info: Visiting Student
+  info: Visiting PhD Student
   email: 0
   website: 0
   github: 0
@@ -276,7 +276,7 @@
   number_educ: 2
   education1: PhD student in Computer Engineering, University of Electronic Science and Technology of China, China
   education2: BSc in Electrical Engineering, Qingdao University of Science and Technology, China
-  alumni: 0
+  alumni: 1
 
 - name: Tina Zhang
   photo: tina.jpg
@@ -290,7 +290,7 @@
   number_educ: 2
   education1: MSc student in Biomedical Engineering, University of British Columbia, Canada
   education2: BASc in Biomedical Engineering (Bioinformatics) and minor in Biochemistry, University of British Columbia, Canada
-  alumni: 0
+  alumni: 1
 
 - name: Yiyang Wang
   photo: yiyang2.jpg 
